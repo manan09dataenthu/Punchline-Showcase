@@ -2,7 +2,7 @@
 
 *A payroll reconciliation platform for Amazon delivery service partners (DSPs) on ADP and Paycom. Designed and owned by Manan Sharma.*
 
-![Analyst Today page](images/today.png)
+![Analyst Today page](images/today.jpg)
 
 ## The problem
 
@@ -62,7 +62,7 @@ flowchart LR
 - **One source of truth.** Everything lives in one database; Excel outputs are generated on demand, and the final reports are frozen at lock.
 - **Built for the real users.** Analysts get a Today page with one next action per client; US clients get large buttons, 12-hour times and plain words on their phones.
 
-![Client approval on a phone](images/client_approval_phone.png)
+![Client approval on a phone](images/phone_client_approval.jpg)
 
 ## Testing approach
 

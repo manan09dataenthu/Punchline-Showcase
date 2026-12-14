@@ -6,13 +6,13 @@ Weekly reports go in (timecard, HRMS, Amazon Flex and Cortex, dispatch, training
 
 ### ▶ [Browse all 66 screens](https://manan09dataenthu.github.io/Punchline-Showcase/)
 
-![Findings](images/findings.png)
+![Findings](images/findings.jpg)
 
 | | |
 |---|---|
-| ![Analyst Today](images/today.png) | ![Client approval](images/client_approval.png) |
+| ![Analyst Today](images/today.jpg) | ![Client approval](images/client_approval.jpg) |
 | Analyst: one next action per client | Client approves corrections, time off and bonuses |
-| ![Lock review](images/lock_review.png) | ![Payroll review](images/payroll_review.png) |
+| ![Lock review](images/lock_review.jpg) | ![Payroll review](images/payroll_review.jpg) |
 | Auditor locks the week against four conditions | Supervisor reviews payroll and submits |
 
 ## Highlights
