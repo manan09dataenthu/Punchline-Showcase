@@ -1,7 +1,7 @@
 <!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Punchline · case study</title><style>*{box-sizing:border-box}body{margin:0;font-family:Inter,system-ui,-apple-system,'Segoe UI',Roboto,Arial,sans-serif;background:#F6F5F1;color:#14213D;line-height:1.6;font-size:16px}
 .top{background:#14213D;padding:12px 20px}.top a{color:#fff;font-weight:600;text-decoration:none}
 main{max-width:760px;margin:0 auto;padding:24px 20px 60px}h1{font-size:30px;margin:8px 0 12px}h2{font-size:22px;margin:32px 0 8px}h3{font-size:18px}
-img{max-width:100%;height:auto;border:1px solid #DDD8CC;border-radius:8px}table{display:block;overflow-x:auto;border-collapse:collapse;font-size:14px}td,th{border:1px solid #DDD8CC;padding:6px 10px;text-align:left}a{color:#9C4416}</style></head><body><div class="top"><a href="index.html">← Back to all screens</a></div><main><h1>Punchline: case study</h1>
+img{max-width:100%;height:auto;border:1px solid #DDD8CC;border-radius:8px}table{display:block;overflow-x:auto;border-collapse:collapse;font-size:14px}td,th{border:1px solid #DDD8CC;padding:6px 10px;text-align:left}a{color:#9C4416}.flow{display:flex;flex-wrap:wrap;align-items:center;gap:6px;margin:12px 0}.st{background:#14213D;color:#fff;border-radius:6px;padding:6px 10px;font-size:14px;font-weight:600}.ar{color:#E07A2F;font-weight:700}</style></head><body><div class="top"><a href="index.html">← Back to all screens</a></div><main><h1>Punchline: case study</h1>
 <p><em>A payroll reconciliation platform for Amazon delivery service partners (DSPs) on ADP and Paycom. Designed and owned by Manan Sharma.</em></p>
 <p><img alt="Analyst Today page" src="images/today.jpg" /></p>
 <h2>The problem</h2>
@@ -15,17 +15,7 @@ img{max-width:100%;height:auto;border:1px solid #DDD8CC;border-radius:8px}table{
 <p>It is slow, repetitive and easy to get wrong, and a mistake means someone is paid wrongly.</p>
 <h2>The solution</h2>
 <p>Punchline turns that week into a guided, checked process:</p>
-<p><code>mermaid
-flowchart LR
-    A[Weekly reports&lt;br/&gt;timecard, HRMS, Amazon,&lt;br/&gt;dispatch, training] --&gt; B[Checks on upload&lt;br/&gt;dates, columns, duplicates]
-    B --&gt; C[Employee glossary&lt;br/&gt;match people across systems]
-    C --&gt; D[Reconciliation Master&lt;br/&gt;one row per person per day]
-    D --&gt; E[27 discrepancy flags]
-    E --&gt; F[Correction Report]
-    F --&gt; G[Client approves&lt;br/&gt;corrections, PTO, bonuses]
-    G --&gt; H[Analyst edits HRMS&lt;br/&gt;next upload verifies]
-    H --&gt; I[Compliance check&lt;br/&gt;and final register check]
-    I --&gt; J[Week locked&lt;br/&gt;payroll submitted]</code></p>
+<div class="flow"><span class="st">Weekly reports in</span><span class="ar">→</span><span class="st">Checks on upload</span><span class="ar">→</span><span class="st">Employee glossary</span><span class="ar">→</span><span class="st">Reconciliation Master</span><span class="ar">→</span><span class="st">27 discrepancy flags</span><span class="ar">→</span><span class="st">Correction Report</span><span class="ar">→</span><span class="st">Client approves</span><span class="ar">→</span><span class="st">Analyst edits HRMS</span><span class="ar">→</span><span class="st">Next upload verifies</span><span class="ar">→</span><span class="st">Compliance and final register check</span><span class="ar">→</span><span class="st">Week locked</span></div>
 <ol>
 <li><strong>Upload.</strong> The analyst drops the week's reports. Wrong dates, missing columns or a file already uploaded are stopped on the spot, with the reason.</li>
 <li><strong>Glossary.</strong> People are matched across the HRMS, Amazon and dispatch by ID and by normalised name. Uncertain matches are never guessed; they go to a short review list.</li>
