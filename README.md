@@ -1,6 +1,6 @@
 # Punchline: design showcase
 
-**Punchline** is a payroll reconciliation platform for Amazon delivery service partners on **ADP and Paycom**, designed by **Manan Sharma** · [LinkedIn](https://linkedin.com/in/manan-data-enthu) · [Email](mailto:manan09.work@gmail.com)
+**Punchline** is a payroll reconciliation platform for Amazon delivery service partners on **ADP and Paycom**, designed by **Manan Sharma** · [Email](mailto:manan09.work@gmail.com)
 
 Weekly reports go in (timecard, HRMS, Amazon Flex and Cortex, dispatch, training). Punchline matches people across systems, checks 27 discrepancy rules, produces a correction report the client approves on their phone before any payroll edit, then checks compliance and the final payroll register and locks the week.
 
@@ -23,7 +23,7 @@ Weekly reports go in (timecard, HRMS, Amazon Flex and Cortex, dispatch, training
 - Compliance checks: 60 hours in 7 days, 12-hour day, 10-hour rest, days in a row
 - Independent test data with planted discrepancies and answer keys
 
-**[Read the case study →](CASE_STUDY.md)**
+**[Read the case study →](https://manan09dataenthu.github.io/Punchline-Showcase/case-study.html)**
 
 ## Status
 
