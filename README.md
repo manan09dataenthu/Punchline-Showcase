@@ -4,7 +4,7 @@
 
 Weekly reports go in (timecard, HRMS, Amazon Flex and Cortex, dispatch, training). Punchline matches people across systems, checks 27 discrepancy rules, produces a correction report the client approves on their phone before any payroll edit, then checks compliance and the final payroll register and locks the week.
 
-### ▶ [Browse all 66 screens](https://manan09dataenthu.github.io/punchline-showcase/)
+### ▶ [Browse all 66 screens](https://manan09dataenthu.github.io/Punchline-Showcase/)
 
 ![Findings](images/findings.png)
 

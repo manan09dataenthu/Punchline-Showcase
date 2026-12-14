@@ -51,7 +51,7 @@ flowchart LR
 | Supervisor | Payroll numbers across clients, submits payroll, lock certificate |
 | Admin | Users, organisation, HRMS rule sets, onboarding |
 
-66 screens were designed across these roles. See the [screen gallery](https://manan09dataenthu.github.io/punchline-showcase/).
+66 screens were designed across these roles. See the [screen gallery](https://manan09dataenthu.github.io/Punchline-Showcase/).
 
 ## Design decisions worth talking about
 
