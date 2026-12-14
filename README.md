@@ -1,6 +1,6 @@
 # Punchline: design showcase
 
-**Punchline** is a payroll reconciliation platform for Amazon delivery service partners on **ADP and Paycom**, designed by Manan Sharma.
+**Punchline** is a payroll reconciliation platform for Amazon delivery service partners on **ADP and Paycom**, designed by **Manan Sharma** · [LinkedIn](https://linkedin.com/in/manan-data-enthu) · [Email](mailto:manan09.work@gmail.com)
 
 Weekly reports go in (timecard, HRMS, Amazon Flex and Cortex, dispatch, training). Punchline matches people across systems, checks 27 discrepancy rules, produces a correction report the client approves on their phone before any payroll edit, then checks compliance and the final payroll register and locks the week.
 
