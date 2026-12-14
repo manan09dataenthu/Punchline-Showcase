@@ -1,9 +1,12 @@
 <!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Punchline · case study</title><style>*{box-sizing:border-box}body{margin:0;font-family:Inter,system-ui,-apple-system,'Segoe UI',Roboto,Arial,sans-serif;background:#F6F5F1;color:#14213D;line-height:1.6;font-size:16px}
 .top{background:#14213D;padding:12px 20px}.top a{color:#fff;font-weight:600;text-decoration:none}
 main{max-width:760px;margin:0 auto;padding:24px 20px 60px}h1{font-size:30px;margin:8px 0 12px}h2{font-size:22px;margin:32px 0 8px}h3{font-size:18px}
-img{max-width:100%;height:auto;border:1px solid #DDD8CC;border-radius:8px}table{display:block;overflow-x:auto;border-collapse:collapse;font-size:14px}td,th{border:1px solid #DDD8CC;padding:6px 10px;text-align:left}a{color:#9C4416}.flow{display:flex;flex-wrap:wrap;align-items:center;gap:6px;margin:12px 0}.st{background:#14213D;color:#fff;border-radius:6px;padding:6px 10px;font-size:14px;font-weight:600}.ar{color:#E07A2F;font-weight:700}</style></head><body><div class="top"><a href="index.html">← Back to all screens</a></div><main><h1>Punchline: case study</h1>
+img{max-width:100%;height:auto;border:1px solid #DDD8CC;border-radius:8px}table{display:block;overflow-x:auto;border-collapse:collapse;font-size:14px}td,th{border:1px solid #DDD8CC;padding:6px 10px;text-align:left}a{color:#9C4416}.flow{display:flex;flex-wrap:wrap;align-items:center;gap:6px;margin:12px 0}.st{background:#14213D;color:#fff;border-radius:6px;padding:6px 10px;font-size:14px;font-weight:600}.ar{color:#E07A2F;font-weight:700}html{-webkit-text-size-adjust:100%}img.ph{display:block;max-width:300px;margin:12px auto}figure,p>a>img{margin:0}.cap{font-size:13px;color:#5A6372}
+@media (max-width:600px){body{font-size:17px}main{padding:18px 16px 48px}h1{font-size:26px}h2{font-size:21px}
+.flow{flex-direction:column;align-items:stretch;gap:4px}.flow .st{text-align:center;padding:10px}.flow .ar{text-align:center;transform:rotate(90deg);line-height:1}
+table{display:table;width:100%;font-size:14px}td,th{padding:8px}img.ph{max-width:240px}}</style></head><body><div class="top"><a href="index.html">← Back to all screens</a><a href="Punchline_Case_Study.pdf" style="float:right">Download PDF</a></div><main><h1>Punchline: case study</h1>
 <p><em>A payroll reconciliation platform for Amazon delivery service partners (DSPs) on ADP and Paycom. Designed and owned by Manan Sharma.</em></p>
-<p><img alt="Analyst Today page" src="images/today.jpg" /></p>
+<p><a href="images/today.jpg"><img alt="Analyst Today page" src="images/today.jpg" /></a><br><span class="cap">Tap the picture to see it full size.</span></p>
 <h2>The problem</h2>
 <p>Delivery companies pay drivers from timecards in their HRMS (ADP or Paycom). Every week those timecards have to be checked by hand against several other sources: Amazon's Flex and Cortex reports, the company's own dispatch sign-out sheet, the Amazon training report, and the HR status report. A payroll analyst typically:</p>
 <ul>
@@ -67,7 +70,7 @@ img{max-width:100%;height:auto;border:1px solid #DDD8CC;border-radius:8px}table{
 <li><strong>One source of truth.</strong> Everything lives in one database; Excel outputs are generated on demand, and the final reports are frozen at lock.</li>
 <li><strong>Built for the real users.</strong> Analysts get a Today page with one next action per client; US clients get large buttons, 12-hour times and plain words on their phones.</li>
 </ul>
-<p><img alt="Client approval on a phone" src="images/phone_client_approval.jpg" /></p>
+<p><a href="images/phone_client_approval.jpg"><img alt="Client approval on a phone" class="ph" src="images/phone_client_approval.jpg" /></a></p>
 <h2>Testing approach</h2>
 <p>A separate test-data stream builds three sample companies (weekly and biweekly, ADP and Paycom, 12–20 weeks each, across a daylight-saving change and a holiday) with <strong>invented</strong> names and IDs and <strong>planted</strong> discrepancies. Each week has an answer key written from the rules alone, without seeing the engine. A third of the weeks are held back and only run at the end, so the engine cannot be tuned to them.</p>
 <h2>Technology</h2>
@@ -108,4 +111,4 @@ img{max-width:100%;height:auto;border:1px solid #DDD8CC;border-radius:8px}table{
 </tbody>
 </table>
 <h2>My role</h2>
-<p>Everything: the idea, the payroll domain rules, the workflow and approval design, the screens, the data model and the build plan, working with AI assistants for design, documentation and code.</p></main></body></html>
+<p>Everything: the idea, the payroll domain rules, the workflow and approval design, the screens, the data model and the build plan, working with AI assistants for design, documentation and code.</p><p style="margin-top:32px"><a href="index.html">← Back to all screens</a></p></main></body></html>
