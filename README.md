@@ -27,6 +27,6 @@ Weekly reports go in (timecard, HRMS, Amazon Flex and Cortex, dispatch, training
 
 ## Status
 
-Business rules locked and screens designed (Dec 2026). Engine in progress (Python · PostgreSQL · Django).
+Business rules locked and screens designed (Dec 2026). Foundations built and tested (database, upload command, nightly backup); engine report reading in progress; web app started in parallel (Python · PostgreSQL · Django).
 
 *All names and numbers are invented sample data. This repository holds the design only; the product's code is kept separately.*

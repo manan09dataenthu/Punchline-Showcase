@@ -79,8 +79,10 @@ Python engine · PostgreSQL · Django web app · Power BI for dashboard design. 
 | Business rules | Locked (Dec 2026) |
 | Screens (5 roles, 66 screens) | Designed |
 | Technical workflow and build plan | Written |
-| Engine (B0–B5) | In progress |
-| Web app (B6–B8) | Planned |
+| Foundations (B0): database, upload command, nightly backup with restore test | Built and tested |
+| Engine (B1–B5): report reading, matching, flags, outputs | In progress (B1 started) |
+| Web app: sign-in, roles, uploads, activity log | Started in parallel (Dec 2026) |
+| Web app: findings, approvals, compliance, lock | Planned, after the engine |
 | Pilot | Planned |
 
 ## My role
